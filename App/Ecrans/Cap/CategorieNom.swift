@@ -40,6 +40,6 @@ extension VillagePlannerKit.Category {
         }
     }
 
-    /// L'ordre d'affichage de la maquette (PLAN §3.1).
+    /// L'ordre d'affichage de la maquette.
     static let ordreAffichage: [VillagePlannerKit.Category] = [.defenses, .heroes, .laboratory, .walls, .traps, .economy, .pets, .equipment]
 }

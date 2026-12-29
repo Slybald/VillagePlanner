@@ -2,7 +2,7 @@ import Foundation
 import Testing
 @testable import VillagePlannerKit
 
-// Simulation et cap (T13) : règles S0 à S5 et S7 du PLAN §5.4, listées en tête de Simulation.swift.
+// Simulation et cap : règles S0 à S5 et S7, listées en tête de Simulation.swift.
 // Villages inventés à l'HDV 3 (aides `Prio` de PrioritesTests), dates en secondes après `Rest.date` (la photo).
 
 enum Sim {
@@ -84,7 +84,7 @@ enum Sim {
     }
 
     @Test func S2_laLimiteDeHerosSeReappliqueAChaqueEvenement() {
-        // Trois ouvriers, un héros à la fois. File (T12) : king2, cannon2, king3, queen2.
+        // Trois ouvriers, un héros à la fois. File : king2, cannon2, king3, queen2.
         // t = 0 : king2, cannon2 ; le 3e ouvrier ne prend ni king3 (S3) ni queen2 (limite) : il reste libre.
         // t = 100 : king3 ; queen2 attend encore. t = 200 : queen2.
         let items = [P.item(P.king, .heroes, section: "heroes", [S.lv(10), S.lv(100), S.lv(100)]),
@@ -342,7 +342,7 @@ enum Sim {
     @Test func reelHdv16_capAuDessusDeLaBorneBasse() {
         let b = Aleatoire.bounds(Réel.steps, Réel.village, Profile())
         let cap = Réel.plan.cap!.timeIntervalSince(Réel.export.date)
-        // Borne du PLAN §5.4 (ouvriers ÷ 6, plus longue chaîne) et borne par poste (le labo, seul, fait tout à la suite).
+        // Borne basse (ouvriers ÷ 6, plus longue chaîne) et borne par poste (le labo, seul, fait tout à la suite).
         print("reel-hdv16 : cap \(cap / 86_400) j ; borne du PLAN \(Double(b.plan) / 86_400) j ; borne par poste \(Double(b.all) / 86_400) j")
         #expect(cap >= Double(b.all))
         #expect(cap <= Double(b.all) * 1.01)                                  // le labo fixe le cap, à 1 % près
@@ -371,7 +371,7 @@ extension Réel {
     }
 }
 
-/// Villages aléatoires à graine fixe et les propriétés du plan (PLAN §10).
+/// Villages aléatoires à graine fixe et les propriétés du plan.
 enum Aleatoire {
     typealias P = Prio
 
@@ -444,7 +444,7 @@ enum Aleatoire {
         return (v, r, Profile(builderReduction: reduction, heroLimit: limit, quietHours: quiet), now)
     }
 
-    /// Bornes basses du cap, en secondes après `now` : celle du PLAN §5.4 (ouvriers ÷ nombre d'ouvriers, plus longue
+    /// Bornes basses du cap, en secondes après `now` : la borne générale (ouvriers ÷ nombre d'ouvriers, plus longue
     /// chaîne d'un exemplaire, héros à faire ÷ limite) et la même avec un terme par poste (labo, familiers : un seul).
     /// Les héros déjà en cours ne comptent pas dans le terme des héros : S1 les laisse tourner ensemble.
     static func bounds(_ steps: [UpgradeStep], _ v: Village, _ profile: Profile, blocked: [BlockedStep] = []) -> (plan: Int, all: Int) {

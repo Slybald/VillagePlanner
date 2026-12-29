@@ -2,7 +2,7 @@ import Foundation
 import Testing
 @testable import VillagePlannerKit
 
-// Lecteur d'export (T03). Le contrat des résultats est Fixtures/LISEZMOI.md.
+// Lecteur d'export. Le contrat des résultats est Fixtures/LISEZMOI.md.
 
 enum Fixtures {
     static func texte(_ nom: String) throws -> String {
@@ -191,7 +191,7 @@ struct GénérateurGraine: RandomNumberGenerator {
     }
 
     @Test func futur02IdentifiantInconnuSansAvertissementDuLecteur() throws {
-        // L'avertissement « identifiant inconnu » viendra du Village (T05).
+        // L'avertissement « identifiant inconnu » viendra du Village.
         let e = try Fixtures.lire("futur-02-identifiant-inconnu")
         #expect(e.entrée("units", 77_777_777) != nil)
         #expect(e.sections["units"]?.last?.id == 77_777_777)

@@ -12,7 +12,7 @@ extension ModeleApp {
     }
 }
 
-/// L'écran Joueur (PLAN §3.4, T30) : les valeurs de la dernière lecture, leurs courbes, les équipements équipés.
+/// L'écran Joueur : les valeurs de la dernière lecture, leurs courbes, les équipements équipés.
 /// Sans clé ni lecture, il dit en deux phrases ce qu'il montrerait et où l'activer. Rien ne part sans clé.
 struct EcranJoueur: View {
     @Environment(ModeleApp.self) private var modele

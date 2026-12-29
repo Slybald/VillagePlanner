@@ -2,7 +2,7 @@ import Foundation
 import Testing
 @testable import VillagePlannerKit
 
-// Priorités (T12) : règles P1 à P6 et E1 à E4 du PLAN §5.3, listées en tête de Priorites.swift.
+// Priorités : règles P1 à P6 et E1 à E4, listées en tête de Priorites.swift.
 // Petites références inventées, calculables de tête ; le village réel sert à l'exemple écrit à la main.
 
 enum Prio {
@@ -323,7 +323,7 @@ enum Prio {
         #expect(P.labels(q[.blacksmith]) == ["gear23", "gear3"])
     }
 
-    // MARK: - Équipements équipés (T30)
+    // MARK: - Équipements équipés
 
     static let forge = [P.item(P.gear, .equipment, section: "equipment", worker: .blacksmith, resource: .shinyOre, [P.lv(nil, 0), P.lv(1, 0), P.lv(1, 0)]),
                         P.item(P.gear2, .equipment, section: "equipment", worker: .blacksmith, resource: .shinyOre, [P.lv(nil, 0), P.lv(9, 0), P.lv(9, 0)])]
@@ -383,7 +383,7 @@ enum Prio {
         #expect(k([(.shinyOre, 3000)]) < k([(.shinyOre, 100), (.glowyOre, 10)]))     // le minerai lumineux départage
         #expect(k([(.glowyOre, 900)]) < k([(.starryOre, 1)]))
         #expect(k([(.starryOre, 9_999)]) < CostKey(nil))                             // sans prochain niveau : en dernier
-        // La règle tient aussi dans `AdviceData.sorted` (T11).
+        // La règle tient aussi dans `AdviceData.sorted`.
         struct T { let id: Int; let cost: [ResourceAmount]? }
         let items = [T(id: 3, cost: nil), T(id: 2, cost: [ResourceAmount(resource: .darkElixir, amount: 1)]),
                      T(id: 1, cost: [ResourceAmount(resource: .elixir, amount: 50)])]

@@ -2,7 +2,7 @@ import Foundation
 import Testing
 @testable import VillagePlannerKit
 
-// Historique (T07) : photos enregistrées tel quel, une seule par `timestamp`, relues du plus récent au plus ancien.
+// Historique : photos enregistrées tel quel, une seule par `timestamp`, relues du plus récent au plus ancien.
 
 /// Un dossier neuf par test, supprimé à la fin.
 struct DossierTemporaire {
@@ -168,7 +168,7 @@ func exportMinimal(_ timestamp: Int, niveauHDV: Int = 1) -> String {
     }
 }
 
-// Index et différences (T22). Référence inventée : `Mini` (VillageTests.swift).
+// Index et différences. Référence inventée : `Mini` (VillageTests.swift).
 
 /// Un export à une date donnée. `batiments` : le contenu du tableau "buildings", en JSON.
 func photoMini(_ t: Int, _ batiments: String, equipements: String = "") -> String {

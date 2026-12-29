@@ -2,7 +2,7 @@ import Foundation
 import Testing
 @testable import VillagePlannerKit
 
-// Taux d'occupation et cap « à ton rythme » (T24) : règles O1 à O7, listées en tête de Occupation.swift.
+// Taux d'occupation et cap « à ton rythme » : règles O1 à O7, listées en tête de Occupation.swift.
 // Photos inventées, calculables de tête : un HDV 3, une ou deux cabanes d'ouvrier, un canon dont les niveaux 2, 3 et 4
 // durent 10 h, 20 h et 40 h, un labo et une troupe de labo. Les dates sont en heures après `Occ.t0`.
 

@@ -2,7 +2,7 @@ import Foundation
 import Testing
 @testable import VillagePlannerKit
 
-// Les squelettes du §7.2 répondent sans planter (aucun fatalError atteignable depuis l'app).
+// Les squelettes du paquet répondent sans planter (aucun fatalError atteignable depuis l'app).
 
 @Test func exportVideEstRefuse() {
     #expect(throws: ExportError.empty) { try VillageExport.parse("  \n") }

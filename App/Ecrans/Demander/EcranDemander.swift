@@ -1,8 +1,8 @@
 import VillagePlannerKit
 import SwiftUI
 
-/// L'écran « Demander » (PLAN §3.4) : la consigne en entier, ce que dit le moteur quand le conseiller l'a reformulée,
-/// et le profil de jeu en clair, le profil en une phrase (à confirmer) et les questions sur le plan (T21).
+/// L'écran « Demander » : la consigne en entier, ce que dit le moteur quand le conseiller l'a reformulée,
+/// et le profil de jeu en clair, le profil en une phrase (à confirmer) et les questions sur le plan.
 struct EcranDemander: View {
     let affiche: VillageAffiche
     let reference: ReferenceData

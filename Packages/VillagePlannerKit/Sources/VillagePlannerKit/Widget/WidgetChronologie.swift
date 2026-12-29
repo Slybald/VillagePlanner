@@ -34,7 +34,7 @@ extension [WidgetLigne] {
     public var prochain: WidgetLigne? { filter { !$0.estLibre }.min { $0.travail!.fin < $1.travail!.fin } }
 }
 
-/// La chronologie du widget (PLAN §7.3) : une fonction pure, sans horloge ni lecture de fichier.
+/// La chronologie du widget : une fonction pure, sans horloge ni lecture de fichier.
 /// Une entrée à `maintenant`, une à la fin de chaque minuteur, et « photo à refaire » à la fin du dernier.
 /// WidgetKit change d'entrée à l'heure juste, hors du budget de rafraîchissements d'iOS.
 public enum WidgetChronologie {

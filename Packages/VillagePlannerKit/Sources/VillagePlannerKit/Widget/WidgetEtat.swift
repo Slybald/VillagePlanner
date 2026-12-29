@@ -1,6 +1,6 @@
 import Foundation
 
-/// Ce que l'app écrit pour le widget dans le conteneur partagé (T25) : les minuteurs de la dernière photo, couloir par
+/// Ce que l'app écrit pour le widget dans le conteneur partagé : les minuteurs de la dernière photo, couloir par
 /// couloir. Le widget ne lit que ça : aucun calcul de plan, aucun réseau. Un fichier JSON, un dossier d'images à côté.
 public struct WidgetEtat: Codable, Equatable, Sendable {
     public static let format = 1

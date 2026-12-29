@@ -1,8 +1,8 @@
 import VillagePlannerKit
 import SwiftUI
 
-/// Les Réglages (PLAN §3.4) : le profil de jeu et les réductions en cours. Chaque changement est enregistré
-/// et le plan se recalcule aussitôt (T17).
+/// Les Réglages : le profil de jeu et les réductions en cours. Chaque changement est enregistré
+/// et le plan se recalcule aussitôt.
 struct EcranReglages: View {
     let reference: ReferenceData
     @Environment(ModeleApp.self) private var modele

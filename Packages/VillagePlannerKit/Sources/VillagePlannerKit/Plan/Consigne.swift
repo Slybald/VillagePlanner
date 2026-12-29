@@ -1,6 +1,6 @@
 import Foundation
 
-// La consigne du moteur (PLAN §3.1, §6.3 G3) : une ou deux phrases écrites par un gabarit à partir du plan.
+// La consigne du moteur : une ou deux phrases écrites par un gabarit à partir du plan.
 // Elle est toujours disponible : c'est le repli du conseiller (clé absente, budget atteint, refus).
 //
 // Les cas, dans l'ordre où le gabarit les examine :

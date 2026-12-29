@@ -1,6 +1,6 @@
 import Foundation
 
-// Le taux d'occupation (PLAN §1.3, §5.4) : entre deux photos, le temps où chaque poste a travaillé et celui où il
+// Le taux d'occupation : entre deux photos, le temps où chaque poste a travaillé et celui où il
 // n'a rien fait, puis le rythme des 30 derniers jours que la simulation applique pour la date « à ton rythme ».
 //
 // Règles de ce fichier, reprises dans les noms de tests (OccupationTests) :

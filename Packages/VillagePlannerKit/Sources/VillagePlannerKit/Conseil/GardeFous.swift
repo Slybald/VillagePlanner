@@ -1,6 +1,6 @@
 import Foundation
 
-// Les garde-fous (PLAN §6.2). Le modèle ne produit plus de consigne : il choisit des identifiants dans une liste fermée
+// Les garde-fous. Le modèle ne produit plus de consigne : il choisit des identifiants dans une liste fermée
 // (le schéma de la requête les énumère) et écrit UNE raison. L'app compose la consigne à partir du plan : aucune valeur
 // chiffrée, aucune date, aucun nom d'élément ne vient du modèle.
 //  G1  aucun chiffre inventé : la raison ne contient ni chiffre, ni nombre en lettres, ni heure, date, jour, montant, ni
@@ -105,7 +105,7 @@ public enum GardeFous {
     }
 
     /// La phrase d'un modèle (une raison, ou l'explication d'une question) : une phrase française courte, sans chiffre ni date, qui ne
-    /// nomme que les éléments de `permis` (G1, G2). Rend la phrase nettoyée. Partagée par le conseiller (T20) et les questions (T21).
+    /// nomme que les éléments de `permis` (G1, G2). Rend la phrase nettoyée. Partagée par le conseiller et les questions.
     public static func verifierRaison(_ brut: String, permis: Set<Int>, reference: ReferenceData) -> Result<String, MotifRejet> {
         // La raison : une phrase, un point ou un point d'exclamation final au plus.
         var raison = brut.precomposedStringWithCanonicalMapping.trimmingCharacters(in: .whitespacesAndNewlines)

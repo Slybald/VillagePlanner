@@ -2,7 +2,7 @@ import Foundation
 import Testing
 @testable import VillagePlannerKit
 
-// La consigne du moteur (T16) : les cinq cas de la tâche et les dates en français, listés en tête de Consigne.swift.
+// La consigne du moteur : les cinq cas de la tâche et les dates en français, listés en tête de Consigne.swift.
 // Villages inventés à l'HDV 3 (aides `Prio`, `Sim`). La photo est `Rest.date` : lundi 12 janvier 1970, 13 h 46 min 40 s
 // en UTC (l'heure s'écrit donc « 13 h 47 », arrondie à la minute supérieure). Un niveau coûte 100 d'or.
 

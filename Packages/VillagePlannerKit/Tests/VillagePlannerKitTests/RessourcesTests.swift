@@ -2,7 +2,7 @@ import Foundation
 import Testing
 @testable import VillagePlannerKit
 
-// Ressources à réunir (T14) : règles R1, R2, R3 du PLAN §5.5, listées en tête de Ressources.swift.
+// Ressources à réunir : règles R1, R2, R3, listées en tête de Ressources.swift.
 // Villages inventés à l'HDV 3 (aides de SimulationTests) : un canon à améliorer niveau par niveau, un seul ouvrier,
 // sans heures sans jeu. Dates en secondes après `Rest.date` (la photo), jours de 86 400 s.
 
@@ -169,7 +169,7 @@ enum Ress {
     ///   18 nov. 7 h 00     Maison des familiers 10 (12 M élixir)
     /// Élixir : échéances 29 M, 15 M, 15 M ; semaine 11+18+15+15+13+12 = 84 M, 84 M ÷ 7 = 12 M par jour.
     /// Élixir noir : 190 000, 150 000, 225 000 ; semaine 565 000 (le Prince 62, 155 000, part à +7,15 j), ÷ 7 = 80 714,3 → 80 715.
-    /// Or : rien dans la semaine (premier lancement le 9 déc.). Murs : 1 125 000 000 d'or (T10), cap le 30 nov. 2028 à 7 h
+    /// Or : rien dans la semaine (premier lancement le 9 déc.). Murs : 1 125 000 000 d'or, cap le 30 nov. 2028 à 7 h
     /// soit 64 762 318 s = 749,56 j après la photo : 1 125 000 000 × 86 400 ÷ 64 762 318 = 1 500 872,8 → 1 500 873 par jour.
     @Test func reelHdv16_ressourcesDesSeptProchainsJours() {
         let plan = Réel.plan

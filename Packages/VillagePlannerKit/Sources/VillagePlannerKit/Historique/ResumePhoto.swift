@@ -1,6 +1,6 @@
 import Foundation
 
-// L'index de l'historique (PLAN §4.5) : un résumé par photo, pour tracer les courbes sans tout relire.
+// L'index de l'historique : un résumé par photo, pour tracer les courbes sans tout relire.
 // C'est un cache : les photos restent la source de vérité, l'index se reconstruit à l'identique.
 
 /// Ce dont le calcul d'un résumé dépend, hors de la photo : la référence, les conseils et le profil.

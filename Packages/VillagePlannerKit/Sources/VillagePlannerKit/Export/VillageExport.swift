@@ -1,6 +1,6 @@
 import Foundation
 
-// Contrat §7.2. Le lecteur est dans ExportReader.swift.
+// Le lecteur est dans ExportReader.swift.
 
 /// L'export lu : le JSON décodé, tout conservé.
 public struct VillageExport: Sendable, Equatable {

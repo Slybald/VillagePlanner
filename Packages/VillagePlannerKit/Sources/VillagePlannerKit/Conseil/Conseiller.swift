@@ -1,7 +1,7 @@
 import CryptoKit
 import Foundation
 
-// Le conseiller (PLAN §6) : demander au modèle de reformuler le plan en consigne, garder la réponse, et ne la montrer
+// Le conseiller : demander au modèle de reformuler le plan en consigne, garder la réponse, et ne la montrer
 // que si les garde-fous l'acceptent. Tout échec rend la consigne du moteur, sans rien dire (G3).
 //
 // Décisions :

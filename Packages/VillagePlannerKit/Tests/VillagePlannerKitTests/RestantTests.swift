@@ -2,7 +2,7 @@ import Foundation
 import Testing
 @testable import VillagePlannerKit
 
-// Améliorations restantes (T10) : règles Q1 à Q7 du PLAN §5.2, listées en tête de Restant.swift.
+// Améliorations restantes : règles Q1 à Q7, listées en tête de Restant.swift.
 // Référence inventée `Rest`, calculable de tête ; le village réel sert aux étapes écrites à la main.
 
 enum Rest {

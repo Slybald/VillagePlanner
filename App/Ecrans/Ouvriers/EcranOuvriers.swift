@@ -1,7 +1,7 @@
 import VillagePlannerKit
 import SwiftUI
 
-/// L'écran Ouvriers (PLAN §3.2) : ce qu'il faut réunir, puis un couloir par ouvrier, un pour le labo, un pour les familiers.
+/// L'écran Ouvriers : ce qu'il faut réunir, puis un couloir par ouvrier, un pour le labo, un pour les familiers.
 struct EcranOuvriers: View {
     let affiche: VillageAffiche
     let reference: ReferenceData

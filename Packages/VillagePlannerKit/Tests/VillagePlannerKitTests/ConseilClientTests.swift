@@ -3,7 +3,7 @@ import Security
 import Testing
 @testable import VillagePlannerKit
 
-// Client Claude, clé et budget (T19). Aucun test n'appelle le vrai service : le transport est simulé, l'attente aussi,
+// Client Claude, clé et budget. Aucun test n'appelle le vrai service : le transport est simulé, l'attente aussi,
 // et la clé est factice (elle n'a pas la forme d'une vraie clé).
 
 private let cleFactice = "cle-factice-TEST-0000-aaaa-bbbb-cccc-9876"
@@ -244,7 +244,7 @@ struct Cas: Sendable, CustomTestStringConvertible {
         _ = await banc.demander()
         let b = banc.budget.load()
         #expect(b.callsToday == 1)
-        #expect(b.spentThisMonth == 3_500 * 100 + 900 * 500)          // 0,0008 $ (PLAN §6.3)
+        #expect(b.spentThisMonth == 3_500 * 100 + 900 * 500)          // 0,0008 $
         #expect(b.spentDollars == 0.0008)
     }
 

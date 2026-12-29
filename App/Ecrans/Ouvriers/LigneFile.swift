@@ -10,7 +10,7 @@ struct LigneFile: View {
     /// L'amélioration que le joueur peut lancer dès maintenant : l'accent est pour elle.
     var alancer = false
     var taille: CGFloat = 48
-    /// Marquée « Lancé » par le joueur (T28) : le minuteur vient de l'app, pas de la photo. Elle se distingue.
+    /// Marquée « Lancé » par le joueur : le minuteur vient de l'app, pas de la photo. Elle se distingue.
     var lancee: LocalLaunch? = nil
 
     @ScaledMetric(relativeTo: .body) private var image: CGFloat = 1

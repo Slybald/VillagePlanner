@@ -1,6 +1,6 @@
 import Foundation
 
-// Contrat §7.2. Le fichier `Ressources/reference.json` est produit par `outils maj-reference`
+// Le fichier `Ressources/reference.json` est produit par `outils maj-reference`
 // (voir docs/mise-a-jour-du-jeu.md) ; ne pas le modifier à la main.
 
 /// Les données de référence : noms, niveaux, coûts, durées, maximums.

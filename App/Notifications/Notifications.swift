@@ -1,7 +1,7 @@
 import VillagePlannerKit
 import UserNotifications
 
-/// Le seul endroit qui parle au centre de notifications d'iOS (T26). Les échéances viennent de `Echeances` (fonction pure) ;
+/// Le seul endroit qui parle au centre de notifications d'iOS. Les échéances viennent de `Echeances` (fonction pure) ;
 /// ici, on ne fait que les poser. Aucune donnée du joueur n'y passe : le titre et le corps sont ceux de l'échéance.
 enum Notifications {
     private static var centre: UNUserNotificationCenter { .current() }

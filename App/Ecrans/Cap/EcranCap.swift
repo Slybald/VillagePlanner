@@ -1,8 +1,7 @@
 import VillagePlannerKit
 import SwiftUI
 
-/// L'écran Cap (PLAN §3.1). Avant le jalon 2 : pas de date ni de consigne, l'avancement total en grand
-/// à la place de la date, puis les huit catégories.
+/// L'écran Cap : la date de fin, l'avancement total, la consigne, puis les catégories.
 struct EcranCap: View {
     let affiche: VillageAffiche
     let reference: ReferenceData

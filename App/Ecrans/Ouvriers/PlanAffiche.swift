@@ -5,7 +5,7 @@ import Foundation
 /// avec ce que la simulation suppose et ce que les export dit des potions et des assistants.
 struct PlanAffiche {
     let plan: Plan
-    /// Le plan « à ton rythme » (T24) : le même, avec le taux d'occupation mesuré ; nil tant que le rythme n'est pas mesuré.
+    /// Le plan « à ton rythme » : le même, avec le taux d'occupation mesuré ; nil tant que le rythme n'est pas mesuré.
     let planRythme: Plan?
     let rythme: Rhythm?
     let besoins: [ResourceNeed]

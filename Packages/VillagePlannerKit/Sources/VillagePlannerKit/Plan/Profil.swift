@@ -49,7 +49,7 @@ public struct QuietHours: Sendable, Equatable, Codable {
 public struct Profile: Sendable, Equatable, Codable {
     /// Ouvriers : bâtiments, pièges, murs, héros.
     public var builderReduction: Reduction?
-    /// Laboratoire seulement (PLAN §5.2) : ni la Maison des familiers ni la forge.
+    /// Laboratoire seulement : ni la Maison des familiers ni la forge.
     public var laboratoryReduction: Reduction?
     public var orientation: Orientation
     /// Héros en amélioration en même temps ; nil : pas de limite.

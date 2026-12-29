@@ -3,7 +3,7 @@ import Testing
 @testable import VillagePlannerKit
 @testable import outils
 
-/// Chaque élément qui compte dans l'avancement a un nom français (T33).
+/// Chaque élément qui compte dans l'avancement a un nom français.
 @Suite struct NomsFrTests {
     @Test func chaqueElementAvecCategorieAUnNomFrancais() throws {
         let noms = try NomsFr.lire()

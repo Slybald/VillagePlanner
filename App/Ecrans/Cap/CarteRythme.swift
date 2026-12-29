@@ -2,7 +2,7 @@ import VillagePlannerKit
 import SwiftUI
 
 /// Les deux dates du cap côte à côte : au plus tôt (postes jamais à l'arrêt) et à ton rythme (taux d'occupation des
-/// 30 derniers jours). N'existe qu'à partir de trois photos couvrant sept jours (T24).
+/// 30 derniers jours). N'existe qu'à partir de trois photos couvrant sept jours.
 struct CarteRythme: View {
     let auPlusTot: Date
     let aTonRythme: Date

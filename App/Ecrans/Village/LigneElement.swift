@@ -2,12 +2,12 @@ import VillagePlannerKit
 import SwiftUI
 
 /// Un groupe d'exemplaires identiques : nom, niveau actuel et maximum, minuteur.
-/// `complement` : le temps et le coût restants (T10).
+/// `complement` : le temps et le coût restants.
 struct LigneElement: View {
     let element: Element
     let nom: String
     var complement: String? = nil
-    /// nil : pas de bouton ; sinon l'élément est-il épinglé, et ce que fait le bouton (T17).
+    /// nil : pas de bouton ; sinon l'élément est-il épinglé, et ce que fait le bouton.
     var epingle: Bool? = nil
     var basculerEpingle: () -> Void = {}
 

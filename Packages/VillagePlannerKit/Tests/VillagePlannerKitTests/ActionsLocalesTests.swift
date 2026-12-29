@@ -2,7 +2,7 @@ import Foundation
 import Testing
 @testable import VillagePlannerKit
 
-// « Lancé » (T28) : règles L1 à L7, listées en tête de ActionsLocales.swift. Villages à l'HDV 3 (aides `Prio`, `Sim`),
+// « Lancé » : règles L1 à L7, listées en tête de ActionsLocales.swift. Villages à l'HDV 3 (aides `Prio`, `Sim`),
 // dates en secondes après `Rest.date` (la photo).
 
 @Suite struct ActionsLocalesTests {
