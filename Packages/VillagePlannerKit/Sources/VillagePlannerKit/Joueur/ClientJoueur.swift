@@ -1,8 +1,8 @@
 import Foundation
 
-// Le client de l'API officielle (décision D8) : `GET /players/{tag}` par le relais de RoyaleAPI, avec une clé dédiée.
+// Le client de l'API officielle : `GET /players/{tag}` par le relais de RoyaleAPI, avec une clé dédiée.
 // HTTPS vers un hôte fixe, jamais ailleurs ; aucune redirection suivie. Aucun texte de requête ou de réponse n'est
-// journalisé, et la clé ne figure dans aucune erreur. Même transport que le client Claude (T19), donc même faux transport en test.
+// journalisé, et la clé ne figure dans aucune erreur. Même transport que le client Claude, donc même faux transport en test.
 
 /// Pourquoi une lecture n'a pas donné de profil. Chaque cas est distinct et testé ; aucun ne contient la clé.
 public enum JoueurError: Error, Equatable, Sendable {

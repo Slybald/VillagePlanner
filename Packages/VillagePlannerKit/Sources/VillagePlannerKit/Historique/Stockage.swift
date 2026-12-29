@@ -1,6 +1,6 @@
 import Foundation
 
-/// Le conteneur partagé avec le widget (T25). Les photos et leur index restent TOUJOURS dans Application Support :
+/// Le conteneur partagé avec le widget. Les photos et leur index restent TOUJOURS dans Application Support :
 /// le widget ne les lit pas, il lit l'état que l'app publie dans le conteneur (`WidgetEtat`). Sans l'App Group
 /// (interrupteur `VILLAGEPLANNER_WIDGETS=NO`, compte refusé, signature absente), il n'y a pas de conteneur et rien ne change.
 public enum Stockage {

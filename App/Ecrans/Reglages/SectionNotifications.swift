@@ -1,7 +1,7 @@
 import SwiftUI
 import UserNotifications
 
-/// La section « Notifications » des Réglages (T26) : éteinte par défaut. L'autorisation d'iOS n'est demandée qu'au moment
+/// La section « Notifications » des Réglages : éteinte par défaut. L'autorisation d'iOS n'est demandée qu'au moment
 /// où on allume l'option ; refusée, l'option se remet à éteint et la note dit où l'accorder.
 struct SectionNotifications: View {
     @Environment(ModeleApp.self) private var modele

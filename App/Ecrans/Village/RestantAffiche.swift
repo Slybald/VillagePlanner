@@ -1,7 +1,7 @@
 import VillagePlannerKit
 import Foundation
 
-/// Le temps et le coût restants de ce que l'écran Village montre (T10), calculés une fois par écran.
+/// Le temps et le coût restants de ce que l'écran Village montre, calculés une fois par écran.
 struct RestantAffiche {
     private let pas: [UpgradeStep]
     /// « Avec la réduction actuelle… » quand une réduction du profil court à la date du calcul.

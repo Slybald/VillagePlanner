@@ -1,6 +1,6 @@
 import Foundation
 
-// Contrat §7.2. Le fichier `Ressources/conseils.json` est écrit à la main (voir docs/conseils.md) :
+// Le fichier `Ressources/conseils.json` est écrit à la main (voir docs/conseils.md) :
 // ce sont des opinions de guides tiers, datées, pas des faits.
 
 /// Les données de conseil : ordres conseillés, défenses prioritaires. Des opinions, pas des faits.

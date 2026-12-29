@@ -3,7 +3,7 @@ import Testing
 @testable import VillagePlannerKit
 @testable import outils
 
-// Les garde-fous du conseiller (T20, PLAN §6.2). Le modèle choisit des identifiants dans une liste fermée et écrit une raison ;
+// Les garde-fous du conseiller. Le modèle choisit des identifiants dans une liste fermée et écrit une raison ;
 // l'app compose la consigne. G1 : aucun chiffre dans la raison. G2 : identifiants et noms du plan seulement. G3 : tout échec
 // montre la consigne du moteur. Le plan est celui de l'export réel anonymisé `reel-hdv16` (tag factice #2PP).
 
@@ -29,7 +29,7 @@ private func simple(_ t: String) -> String { t.replacingOccurrences(of: insecabl
 @Suite struct GardeFousTests {
     // MARK: - G1 : la table des formes reconnues (lues dans la raison, où aucune n'est permise)
 
-    /// Chaque ligne : une écriture, et ce qu'elle veut dire. C'est la liste des formes reconnues (PLAN §6.2).
+    /// Chaque ligne : une écriture, et ce qu'elle veut dire. C'est la liste des formes reconnues.
     static let formes: [(String, [Valeur])] = [
         // montants
         ("18 M", [.nombre("18000000")]), ("18M", [.nombre("18000000")]), ("18 millions", [.nombre("18000000")]),

@@ -54,7 +54,7 @@ public struct HistoryStore: Sendable {
         return Listing(entries: entries, unreadable: unreadable)
     }
 
-    /// Enregistre la photo (T07) puis met l'index à jour. Une photo plus ancienne que la dernière s'insère à sa place.
+    /// Enregistre la photo puis met l'index à jour. Une photo plus ancienne que la dernière s'insère à sa place.
     @discardableResult
     public func add(_ text: String, context: HistoryContext) throws(SnapshotStore.SaveError)
         -> (outcome: SnapshotStore.Outcome, listing: Listing) {

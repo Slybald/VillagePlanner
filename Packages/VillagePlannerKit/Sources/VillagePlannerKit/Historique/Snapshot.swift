@@ -1,6 +1,6 @@
 import Foundation
 
-/// Une photo : un export enregistré tel quel, dans un fichier nommé par sa date (PLAN §4.5).
+/// Une photo : un export enregistré tel quel, dans un fichier nommé par sa date.
 /// Le résumé calculé (courbes) arrive avec l'historique, T22 : les photos restent la source de vérité.
 public struct Snapshot: Sendable, Equatable, Identifiable {
     /// Le `timestamp` de l'export, à la seconde près.

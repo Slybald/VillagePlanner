@@ -1,6 +1,6 @@
 import Foundation
 
-// G1 (PLAN §6.2) : lire tous les nombres d'un texte, sous n'importe quelle écriture, pour vérifier que chacun figure
+// G1 : lire tous les nombres d'un texte, sous n'importe quelle écriture, pour vérifier que chacun figure
 // dans le résumé envoyé au modèle. La même lecture sert au texte de la réponse et au résumé : deux écritures du même
 // nombre donnent la même `Valeur`.
 //

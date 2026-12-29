@@ -2,7 +2,7 @@ import Foundation
 import Testing
 @testable import VillagePlannerKit
 
-// Historique du joueur (T30) : chaque lecture est gardée avec sa date, le fichier abîmé est toléré, rien n'est écrit
+// Historique du joueur : chaque lecture est gardée avec sa date, le fichier abîmé est toléré, rien n'est écrit
 // hors d'un dossier temporaire. Le tag est le tag factice #2PP.
 
 @Suite struct HistoriqueJoueurTests {

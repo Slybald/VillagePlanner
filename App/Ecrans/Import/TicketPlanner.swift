@@ -1,7 +1,7 @@
 import VillagePlannerKit
 import SwiftUI
 
-/// Ce que l'import vient de changer : le reçu court qui s'ouvre après chaque photo (PLAN §1.3).
+/// Ce que l'import vient de changer : le reçu court qui s'ouvre après chaque photo.
 struct TicketAffiche: Identifiable {
     let photo: Snapshot
     let diff: PhotoDiff

@@ -1,6 +1,6 @@
 import Foundation
 
-// La simulation et le cap (PLAN §5.4) : dérouler le temps et attribuer chaque amélioration à un poste,
+// La simulation et le cap : dérouler le temps et attribuer chaque amélioration à un poste,
 // exemplaire par exemplaire, dans l'ordre des files de Priorites.swift.
 //
 // Règles de ce fichier, reprises dans les noms de tests (SimulationTests) :

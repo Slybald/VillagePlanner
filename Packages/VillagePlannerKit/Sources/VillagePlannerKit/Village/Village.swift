@@ -1,6 +1,6 @@
 import Foundation
 
-/// Le village : fusion de l'export et de la référence (règles V1 à V8, PLAN §5.0).
+/// Le village : fusion de l'export et de la référence (règles V1 à V8).
 public struct Village: Sendable {
     public let townHall: Int
     public let date: Date
@@ -8,7 +8,7 @@ public struct Village: Sendable {
     public let workers: [WorkerKind: Int]
     public let unknown: [ExportEntry]              // identifiants absents de la référence (V5)
     public let status: VillageStatus               // .ok, .staleReference (V5, V6), .unknownTownHall (V7)
-    /// Les équipements que l'API dit équipés (T30) ; vide sans lecture du profil.
+    /// Les équipements que l'API dit équipés ; vide sans lecture du profil.
     public let equipped: Set<Int>
 
     /// Identifiant de l'hôtel de ville, dans la référence comme dans l'export.
@@ -25,7 +25,7 @@ public struct Village: Sendable {
                                                        (1000007, .laboratory), (1000068, .petHouse),
                                                        (1000070, .blacksmith)]
 
-    /// `joueur` : ce que l'API dit des équipements (T30). Il remplace V4 : un équipement qu'elle dit possédé compte même au niveau 1.
+    /// `joueur` : ce que l'API dit des équipements. Il remplace V4 : un équipement qu'elle dit possédé compte même au niveau 1.
     public init(export: VillageExport, reference: ReferenceData, joueur: EquipementsJoueur? = nil) {
         let entries = Self.sections.flatMap { export.sections[$0] ?? [] }
         let th = entries.filter { $0.id == Self.townHallID }.compactMap(\.level).max() ?? 0

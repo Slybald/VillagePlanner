@@ -1,6 +1,6 @@
 import Foundation
 
-// Les assistants dans la simulation (PLAN §5.4, règle S6).
+// Les assistants dans la simulation (règle S6).
 //
 // L'Apprenti ouvrier aide un poste d'ouvriers, l'Assistant de labo le labo (pas la Maison des familiers) ; l'Alchimiste
 // ne change aucune date (multiplicateur 0 dans les données, et il n'est dans aucun poste). Un service dure

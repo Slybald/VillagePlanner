@@ -1,7 +1,7 @@
 import VillagePlannerKit
 import SwiftUI
 
-/// La section « Compte de jeu » des Réglages (T29) : la clé de l'API officielle, collée une fois puis rangée dans le Trousseau
+/// La section « Compte de jeu » des Réglages : la clé de l'API officielle, collée une fois puis rangée dans le Trousseau
 /// (autre compte que celle du conseiller), jamais réaffichée en clair ; le tag vient de la dernière photo. Facultatif :
 /// sans clé, rien ne change dans l'app. Une lecture par ouverture de l'app et une par heure au plus.
 struct SectionCompteDeJeu: View {

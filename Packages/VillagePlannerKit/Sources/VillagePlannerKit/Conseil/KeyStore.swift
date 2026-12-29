@@ -2,7 +2,7 @@ import Foundation
 import Security
 import Synchronization
 
-// La clé d'API du conseiller (décision D7) : dans le Trousseau, sur cet appareil seulement. Jamais dans un fichier,
+// La clé d'API du conseiller : dans le Trousseau, sur cet appareil seulement. Jamais dans un fichier,
 // une préférence ou un journal ; elle ne s'affiche plus en clair une fois enregistrée.
 
 /// Un coffre à un seul secret. Le Trousseau dans l'app, un coffre en mémoire dans les tests et les captures.

@@ -2,7 +2,7 @@ import Foundation
 import Testing
 @testable import VillagePlannerKit
 
-// Enregistrement du profil de jeu (T17) : relecture, décodage tolérant, réduction expirée, recalcul du cap.
+// Enregistrement du profil de jeu : relecture, décodage tolérant, réduction expirée, recalcul du cap.
 
 @Suite struct ProfilStoreTests {
     /// Des préférences neuves pour chaque test.

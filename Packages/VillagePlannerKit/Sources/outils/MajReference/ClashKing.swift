@@ -2,7 +2,7 @@ import VillagePlannerKit
 import Foundation
 
 // Adaptateur de la source ClashKingInc/ClashKingAssets (`assets/static_data/*.json`) vers le format
-// de l'app. Changer de source, c'est réécrire ce fichier (PLAN §4.3).
+// de l'app. Changer de source, c'est réécrire ce fichier.
 
 /// Les fichiers lus dans `assets/static_data/`.
 let fichiersClashKing = ["buildings", "traps", "troops", "spells", "heroes", "pets", "equipment",

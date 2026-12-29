@@ -1,6 +1,6 @@
 import Foundation
 
-// « Lancé » (T28, PLAN §1.3) : le joueur dit à l'app qu'une amélioration est partie, pour qu'elle reste juste sans nouvel
+// « Lancé » : le joueur dit à l'app qu'une amélioration est partie, pour qu'elle reste juste sans nouvel
 // export. L'action est gardée à part ; le village affiché est la photo plus les actions. Aucune horloge : la date de début
 // est donnée par l'app.
 //

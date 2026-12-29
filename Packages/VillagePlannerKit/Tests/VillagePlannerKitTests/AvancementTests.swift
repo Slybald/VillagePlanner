@@ -2,7 +2,7 @@ import Foundation
 import Testing
 @testable import VillagePlannerKit
 
-// Avancement (T05) : règles A1 à A5 du PLAN §5.1. Référence inventée : `Mini` (VillageTests.swift).
+// Avancement : règles A1 à A5. Référence inventée : `Mini` (VillageTests.swift).
 
 @Suite struct AvancementTests {
     func report(_ v: Village, _ r: ReferenceData = Mini.reference) -> ProgressReport { progress(of: v, reference: r) }

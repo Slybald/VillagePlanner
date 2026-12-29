@@ -1,7 +1,7 @@
 import SwiftUI
 import WidgetKit
 
-/// Les trois widgets de Village Planner (T25) : le petit (prochain poste libre), le moyen (les couloirs) et celui de l'écran
+/// Les trois widgets de Village Planner : le petit (prochain poste libre), le moyen (les couloirs) et celui de l'écran
 /// verrouillé (compte à rebours). Ils lisent l'état que l'app écrit dans le conteneur partagé ; aucun réseau.
 @main
 struct VillagePlannerWidgetBundle: WidgetBundle {

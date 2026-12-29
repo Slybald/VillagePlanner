@@ -1,7 +1,7 @@
 import VillagePlannerKit
 import SwiftUI
 
-/// L'écran Village (PLAN §3.3) : les catégories, puis le détail de chacune à la demande.
+/// L'écran Village : les catégories, puis le détail de chacune à la demande.
 struct EcranVillage: View {
     let affiche: VillageAffiche
     let reference: ReferenceData
@@ -151,7 +151,7 @@ private struct LigneInconnu: View {
     }
 }
 
-/// Mention exigée par la politique des contenus de fans de Supercell (PLAN §9), et crédits.
+/// Mention exigée par la politique des contenus de fans de Supercell, et crédits.
 struct MentionLegale: View {
     var body: some View {
         VStack(spacing: Theme.Espace.s) {

@@ -1,6 +1,6 @@
 import Foundation
 
-// L'historique des lectures du profil (T30) et les équipements que l'API dit possédés ou équipés.
+// L'historique des lectures du profil et les équipements que l'API dit possédés ou équipés.
 // Rangé à côté des photos (même racine que `HistoryStore`), dans `joueur.json`. Aucune horloge : la date de la lecture est
 // un paramètre. Le fichier s'écrit en entier et en une fois (atomique) ; un fichier abîmé est mis de côté, jamais effacé.
 

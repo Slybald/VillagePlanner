@@ -1,6 +1,6 @@
 import Foundation
 
-// Le résumé envoyé au modèle (PLAN §6.2) : tout ce qu'il a le droit de dire, sous la forme où il peut le dire.
+// Le résumé envoyé au modèle : tout ce qu'il a le droit de dire, sous la forme où il peut le dire.
 // Chaque valeur y est déjà écrite (« demain 14 h », « 18 M d'or », « Arc-X 11 »). Il ne contient ni le tag, ni l'export
 // brut : seulement des noms du jeu, des niveaux, des dates et des montants calculés par le moteur.
 //

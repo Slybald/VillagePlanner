@@ -2,7 +2,7 @@ import Foundation
 import Testing
 @testable import VillagePlannerKit
 
-// Assistants dans la simulation (T15) : règle S6 du PLAN §5.4, détaillée en tête de Assistants.swift.
+// Assistants dans la simulation : règle S6, détaillée en tête de Assistants.swift.
 // Villages inventés à l'HDV 3 (aides `Prio` et `Sim`), calculés à la main ; dates en secondes après `Rest.date`.
 // Un assistant de niveau n : multiplicateur n, un service d'une heure (3 600 s), pause de 23 h (82 800 s après le
 // début d'un service, soit 86 400 − 3 600).
@@ -333,7 +333,7 @@ enum Aide {
     // MARK: - Village réel
 
     @Test func reelHdv16_assistantsRetires_onRetombeSurLAncienCap() {
-        // Sans assistant (T13) : cap le 30 nov. 2028 à 7 h 00, poste de fin : le labo.
+        // Sans assistant : cap le 30 nov. 2028 à 7 h 00, poste de fin : le labo.
         let sans = makePlan(for: Réel.village, reference: Réel.reference, advice: Réel.advice, profile: Profile(),
                             now: Réel.export.date, boosts: Réel.export.boosts, assistants: Assistants())
         #expect(sans == Réel.plan)

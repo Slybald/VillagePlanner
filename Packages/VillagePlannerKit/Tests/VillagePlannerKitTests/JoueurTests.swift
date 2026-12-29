@@ -3,7 +3,7 @@ import Security
 import Testing
 @testable import VillagePlannerKit
 
-// Client de l'API officielle (T29). Aucun test n'appelle le vrai service : le transport est simulé (celui de T19), la clé est
+// Client de l'API officielle. Aucun test n'appelle le vrai service : le transport est simulé (celui de T19), la clé est
 // factice (elle n'a pas la forme d'une vraie clé), le tag est le tag factice `#2PP` et toutes les valeurs sont inventées.
 
 private let cleJoueur = "cle-factice-JOUEUR-0000-aaaa-bbbb-cccc-4321"

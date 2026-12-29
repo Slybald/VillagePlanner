@@ -28,7 +28,7 @@ struct VitesseTests {
         print("makePlan reel-hdv16 : médiane \(runs[2]) ms de processeur, max \(runs[4]) ms sur 5 passages")
         #expect(runs[2] < 200)
     }
-    /// Reconstruction de l'index (T22) : 365 photos réelles, un an à raison d'une par jour. Temps réel, tous les cœurs.
+    /// Reconstruction de l'index : 365 photos réelles, un an à raison d'une par jour. Temps réel, tous les cœurs.
     @Test func reconstructionDeLIndexDe365PhotosEnMoinsDe60s() throws {
         let dossier = DossierTemporaire(); defer { dossier.supprimer() }
         let h = HistoryStore(root: dossier.url)

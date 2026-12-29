@@ -3,7 +3,7 @@ import Foundation
 import Observation
 import Synchronization
 
-/// Le conseil du modèle, gardé sous sa clé (T20, PLAN §6.3). Il est demandé à l'import et quand la clé du conseil change
+/// Le conseil du modèle, gardé sous sa clé. Il est demandé à l'import et quand la clé du conseil change
 /// (photo, profil, actions « Lancé », versions des données, jour), à la prochaine ouverture de l'écran Cap ; rouvrir l'app sans changement
 /// n'appelle rien. Tout échec laisse la consigne du moteur à l'écran (G3) : ce modèle ne montre jamais une erreur.
 @MainActor @Observable
@@ -15,7 +15,7 @@ final class ModeleConseil {
     private(set) var jusqua: Date?
     @ObservationIgnored private var enCours: String?
     @ObservationIgnored private let conseiller: Conseiller
-    /// Le même client sert les questions de l'écran Demander : un seul budget (T19).
+    /// Le même client sert les questions de l'écran Demander : un seul budget.
     @ObservationIgnored let client: ClaudeClient
     @ObservationIgnored private var exempleAutorise = false
     #if DEBUG

@@ -1,6 +1,6 @@
 import Foundation
 
-// Lecteur d'export (T03). Règle : jamais de plantage, une erreur typée ou une lecture avec avertissements.
+// Lecteur d'export. Règle : jamais de plantage, une erreur typée ou une lecture avec avertissements.
 
 extension VillageExport {
     /// Au-delà, le texte est refusé sans être décodé.

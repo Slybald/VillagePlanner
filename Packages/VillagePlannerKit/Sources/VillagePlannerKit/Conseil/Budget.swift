@@ -1,7 +1,7 @@
 import Foundation
 import Synchronization
 
-// Le plafond du conseiller (PLAN §6.3) : 30 appels par jour et 1 $ par mois, au calendrier de l'appareil.
+// Le plafond du conseiller : 30 appels par jour et 1 $ par mois, au calendrier de l'appareil.
 // Les montants sont des entiers en nanodollars (1 $ = 10^9) : l'addition des dépenses reste exacte.
 
 /// Le champ `usage` d'une réponse de l'API Messages : les tokens réellement facturés.

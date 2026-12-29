@@ -1,6 +1,6 @@
 import Foundation
 
-/// Ce qui a changé entre deux photos (ticket de changements, PLAN §1.3).
+/// Ce qui a changé entre deux photos (ticket de changements).
 public struct PhotoDiff: Sendable, Equatable {
     public struct ItemCount: Sendable, Equatable {
         public let itemID: Int

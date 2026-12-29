@@ -1,7 +1,7 @@
 import VillagePlannerKit
 import SwiftUI
 
-/// La section « Conseiller » des Réglages (T19) : la clé d'API, collée une fois puis rangée dans le Trousseau, jamais
+/// La section « Conseiller » des Réglages : la clé d'API, collée une fois puis rangée dans le Trousseau, jamais
 /// réaffichée en clair ; un bouton pour la vérifier, un pour l'effacer ; les appels du jour et la dépense du mois.
 struct SectionConseiller: View {
     private let cles: any SecretStore

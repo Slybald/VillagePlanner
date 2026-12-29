@@ -1,6 +1,6 @@
 import Foundation
 
-// L'API officielle de Supercell (statistiques de joueur) : tâches T29 et T30. Aucun type au contrat §7.2.
+// L'API officielle de Supercell (statistiques de joueur).
 // Le profil lu par `GET /players/{tag}`. Tout champ absent, d'un autre type ou inconnu est toléré : seul `tag` est exigé,
 // pour reconnaître un profil. Un élément de liste illisible est écarté sans emporter les autres.
 

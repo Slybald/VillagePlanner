@@ -1,9 +1,10 @@
 name: CI
 
-# Lancement manuel seulement : les minutes Mac du dépôt privé ne sont pas disponibles.
-# Les tests tournent en local avant chaque fusion. Remettre push et pull_request
-# quand le dépôt sera public ou les minutes rétablies.
 on:
+  push:
+    branches: [main]
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
   workflow_dispatch:
 
 concurrency:

@@ -1,7 +1,7 @@
 import Foundation
 import Security
 
-// La clé d'API de Supercell (décision D8) : dans le Trousseau, sous un compte qui n'est pas celui de la clé du conseiller.
+// La clé d'API de Supercell : dans le Trousseau, sous un compte qui n'est pas celui de la clé du conseiller.
 // Elle ne sert qu'à `cocproxy.royaleapi.dev` ; jamais dans un fichier, une préférence ou un journal.
 
 /// Le Trousseau iOS pour la clé Supercell : mêmes réglages que celui de T19 (accessible appareil déverrouillé, jamais

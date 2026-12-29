@@ -1,6 +1,6 @@
 import Foundation
 
-// Les améliorations restantes (PLAN §5.2) : tous les niveaux entre le niveau actuel et le maximum de l'HDV.
+// Les améliorations restantes : tous les niveaux entre le niveau actuel et le maximum de l'HDV.
 //
 // Règles de ce fichier, reprises dans les noms de tests (RestantTests) :
 //  Q1  un pas par niveau, de `niveau + 1` au maximum de l'HDV (de 1 pour un bâtiment à construire) ;

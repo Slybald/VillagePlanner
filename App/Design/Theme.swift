@@ -4,7 +4,7 @@ import UIKit
 
 /// Le thème « Village vivant » : la palette du jeu (or, élixir, élixir noir, bois, pierre, ciel), Lilita One pour
 /// les titres et les grands chiffres, Fredoka pour le texte. Seul endroit de l'app où vivent couleurs, polices et
-/// espacements (PLAN §3.5). Contrastes mesurés dans la PR « DA Village vivant » (WCAG, au moins 4,5 pour 1 pour le texte).
+/// espacements. Contrastes mesurés dans la PR « DA Village vivant » (WCAG, au moins 4,5 pour 1 pour le texte).
 enum Theme {
 
     /// Couleurs du catalogue `Assets.xcassets/Palette`, chacune en clair et en sombre.

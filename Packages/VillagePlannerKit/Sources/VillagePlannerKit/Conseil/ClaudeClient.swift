@@ -1,6 +1,6 @@
 import Foundation
 
-// Le client Claude (PLAN §6.3, skill `claude-api`, fichiers cURL) : pas de SDK officiel pour Swift, donc une requête
+// Le client Claude : pas de SDK officiel pour Swift, donc une requête
 // HTTPS directe à l'API Messages. Haiku 5.5, effort `low`, sortie structurée par schéma, pas de préremplissage.
 // Aucun texte de requête ou de réponse n'est journalisé, et la clé ne figure dans aucune erreur.
 

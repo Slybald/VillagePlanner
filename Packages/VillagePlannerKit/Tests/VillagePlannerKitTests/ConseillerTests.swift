@@ -2,7 +2,7 @@ import Foundation
 import Testing
 @testable import VillagePlannerKit
 
-// Le résumé, le cache et la clé du conseil (T20). Le village est l'export réel anonymisé `reel-hdv16` (tag factice #2PP).
+// Le résumé, le cache et la clé du conseil. Le village est l'export réel anonymisé `reel-hdv16` (tag factice #2PP).
 // Aucun test n'appelle le vrai service : le transport est simulé et compte les appels.
 
 /// Un plan, sa consigne et son résumé, calculés comme l'app le fait.

@@ -1,6 +1,6 @@
 import Foundation
 
-// Les ressources à réunir (PLAN §5.5) : le plan donne, pour chaque lancement, sa date, son coût et sa ressource.
+// Les ressources à réunir : le plan donne, pour chaque lancement, sa date, son coût et sa ressource.
 //
 // Règles de ce fichier, reprises dans les noms de tests (RessourcesTests) :
 //  R1  la prochaine échéance : par ressource, le montant à avoir à la date du prochain lancement, et aux deux suivantes ;

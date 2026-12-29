@@ -2,7 +2,7 @@ import Foundation
 import Testing
 @testable import VillagePlannerKit
 
-// Village (T05) : règles V1 à V8 du PLAN §5.0.
+// Village : règles V1 à V8.
 
 /// Une petite référence inventée, calculable de tête. HDV 1 à 3.
 enum Mini {

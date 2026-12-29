@@ -1,6 +1,6 @@
 import Foundation
 
-// Les priorités (PLAN §5.3) : une file ordonnée par poste, sans planning ni horloge.
+// Les priorités : une file ordonnée par poste, sans planning ni horloge.
 //
 // Règles de ce fichier, reprises dans les noms de tests (PrioritesTests) :
 //  File des ouvriers, rang (l'ordre des rangs dépend de l'orientation, table `Orientation.rankOrder`) :
@@ -8,7 +8,7 @@ import Foundation
 //      puis le château de clan et les camps, puis les bâtiments à construire (V1) ;
 //  P2  les héros ;  P3  les défenses clés, dans l'ordre de conseils.json ;  P4  les autres défenses et bâtiments ;
 //  P5  les pièges ;  P6  les murs n'entrent jamais dans la file ;
-//  P7  (réserves trop petites) n'est pas codée : reference.json ne donne pas la capacité des réserves (T04).
+//  P7  (réserves trop petites) n'est pas codée : reference.json ne donne pas la capacité des réserves.
 //  À égalité de rang :
 //  E1  épinglé d'abord (les épingles passent même devant tout leur poste) ;
 //  E2  la ressource la moins demandée par ce qui est déjà placé devant, en part de ce que la file en demande
@@ -23,7 +23,7 @@ import Foundation
 public enum Orientation: String, Sendable, Codable, CaseIterable {
     case balanced, attack, defense
 
-    /// La table du PLAN §5.3, telle quelle.
+    /// La table des priorités, telle quelle.
     public var rankOrder: [BuilderRank] {
         switch self {
         case .balanced: [.p1, .p2, .p3, .p4, .p5]
@@ -157,7 +157,7 @@ private func queue(for worker: WorkerKind, _ steps: [UpgradeStep], _ advice: Adv
             let (x, y) = (pending[a].steps[0], pending[b].steps[0])
             let (px, py) = (profile.pinned.contains(x.itemID), profile.pinned.contains(y.itemID))
             if px != py { return px }
-            // Forge (T30) : les équipements équipés d'abord, après les épingles ; le reste de l'ordre ne change pas.
+            // Forge : les équipements équipés d'abord, après les épingles ; le reste de l'ordre ne change pas.
             let (qx, qy) = (equipped.contains(x.itemID), equipped.contains(y.itemID))
             if worker == .blacksmith, qx != qy { return qx }
             let (rx, ry) = (reason(x).within, reason(y).within)

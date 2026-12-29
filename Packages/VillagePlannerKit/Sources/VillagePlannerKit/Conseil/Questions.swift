@@ -1,6 +1,6 @@
 import Foundation
 
-// Les questions sur le plan (PLAN §6.1, T21). Une question libre est une donnée : elle va dans un bloc délimité du message
+// Les questions sur le plan. Une question libre est une donnée : elle va dans un bloc délimité du message
 // (sans chevrons), jamais dans les consignes. Le modèle ne fait que deux choses, dans UN appel (budget de T19) :
 //  - reconnaître la variante demandée parmi une liste fermée (un enum du schéma), ou « aucune » ;
 //  - écrire une phrase sans chiffre, contrôlée par `GardeFous.verifierRaison` (G1, G2).

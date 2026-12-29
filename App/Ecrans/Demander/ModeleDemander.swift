@@ -3,9 +3,9 @@ import Foundation
 import Observation
 import Synchronization
 
-/// Les deux zones de saisie de l'écran Demander : le profil en une phrase et les questions (T21, PLAN §6.1).
+/// Les deux zones de saisie de l'écran Demander : le profil en une phrase et les questions.
 /// Il vit dans la feuille (`@State`) : fermée, tout disparaît (phrase, profil proposé, questions et réponses). Rien n'est écrit,
-/// rien n'est journalisé ; chaque envoi est un appel compté au budget (T19). Un échec ne montre qu'un message court.
+/// rien n'est journalisé ; chaque envoi est un appel compté au budget. Un échec ne montre qu'un message court.
 @MainActor @Observable
 final class ModeleDemander {
     var phrase = ""

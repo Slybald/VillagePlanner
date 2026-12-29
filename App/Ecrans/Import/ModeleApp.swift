@@ -6,7 +6,7 @@ import UserNotifications
 
 /// Ce que les écrans montrent : un village calculé, et d'où il vient.
 struct VillageAffiche {
-    /// La photo plus les améliorations marquées « Lancé » (T28) : c'est lui que les écrans, le plan et le widget lisent.
+    /// La photo plus les améliorations marquées « Lancé » : c'est lui que les écrans, le plan et le widget lisent.
     let village: Village
     let rapport: ProgressReport
     /// nil pour le village d'exemple, qui n'est jamais enregistré.
@@ -56,11 +56,11 @@ final class ModeleApp {
             recalculerRythme()                               // les réductions et les heures sans jeu entrent dans la mesure
         }
     }
-    /// Prévenir quand un poste se libère (T26) : éteint par défaut, gardé dans les réglages de l'app.
+    /// Prévenir quand un poste se libère : éteint par défaut, gardé dans les réglages de l'app.
     private(set) var notificationsActives = false
     /// Ce qu'iOS a répondu ; `.denied` : les Réglages disent où l'autoriser.
     private(set) var autorisationNotifications = UNAuthorizationStatus.notDetermined
-    /// Le taux d'occupation des 30 derniers jours (T24) ; nil tant qu'il n'y a pas trois photos sur sept jours.
+    /// Le taux d'occupation des 30 derniers jours ; nil tant qu'il n'y a pas trois photos sur sept jours.
     private(set) var rythme: Rhythm?
     @ObservationIgnored private var calculRythme: Task<Void, Never>?
     @ObservationIgnored private var pret = false
@@ -72,7 +72,7 @@ final class ModeleApp {
     var historiqueOuvert = false
     /// Le ticket de changements du dernier import ; nil une fois fermé (il ne revient pas pour cette photo).
     var ticket: TicketAffiche?
-    /// Les améliorations marquées « Lancé » (T28). Gardées à côté des photos ; pour l'exemple, en mémoire seulement.
+    /// Les améliorations marquées « Lancé ». Gardées à côté des photos ; pour l'exemple, en mémoire seulement.
     private(set) var actions: [LocalAction] = []
     /// La dernière marque retirée, tant qu'on peut l'annuler.
     private(set) var retiree: LocalAction?
@@ -104,7 +104,7 @@ final class ModeleApp {
     #endif
     private var store: SnapshotStore { historique.photos }
     private let profilStore: ProfilStore
-    /// Les lectures du profil de joueur (T30), à côté des photos.
+    /// Les lectures du profil de joueur, à côté des photos.
     let joueur: HistoriqueJoueur
     /// Ce que l'API dit des équipements à la dernière lecture ; nil avant la première (la règle V4 s'applique seule).
     private(set) var equipements: EquipementsJoueur?
@@ -375,7 +375,7 @@ final class ModeleApp {
         if actives { planifierNotifications(plan: affiche?.plan?.plan, estExemple: affiche?.estExemple ?? true) } else { Notifications.annuler() }
     }
 
-    /// Annule les notifications en attente et pose celles du plan (T26). L'exemple n'en pose jamais, sauf en débogage
+    /// Annule les notifications en attente et pose celles du plan. L'exemple n'en pose jamais, sauf en débogage
     /// avec `-notification-dans <secondes>` : la première fin est avancée à maintenant + ce délai (captures).
     private func planifierNotifications(plan: Plan?, estExemple: Bool) {
         guard notificationsActives, let reference else { return }
@@ -483,7 +483,7 @@ final class ModeleApp {
                                 reference: reference)
     }
 
-    // MARK: « Lancé » (T28)
+    // MARK: « Lancé »
 
     /// Marque lancée l'amélioration conseillée d'un poste libre, maintenant. Rien n'est écrit dans la photo.
     /// Refusée (poste occupé, exemplaire introuvable) : un message, et rien ne change.
@@ -527,10 +527,10 @@ final class ModeleApp {
         return true
     }
 
-    /// Le tag du joueur, lu dans la dernière photo (jamais en dur) ; nil sans photo lisible. Sert à l'API officielle (T29).
+    /// Le tag du joueur, lu dans la dernière photo (jamais en dur) ; nil sans photo lisible. Sert à l'API officielle.
     var tagJoueur: String? { store.latest()?.export.tag }
 
-    /// Une lecture réussie du profil (T30) : elle est gardée avec sa date, et les équipements équipés passent en tête de la forge.
+    /// Une lecture réussie du profil : elle est gardée avec sa date, et les équipements équipés passent en tête de la forge.
     func joueurLu(_ profil: ProfilJoueur, le date: Date) {
         joueur.enregistrer(profil, le: date)
         guard let reference else { return }

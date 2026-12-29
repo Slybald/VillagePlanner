@@ -17,6 +17,9 @@
 - Réglages du profil de jeu et des réductions.
 - Conseiller : client Claude, clé dans le Trousseau, budget, consigne avec garde-fous, profil en une phrase, questions sur le plan.
 - Compte de jeu : client de l'API officielle par le relais RoyaleAPI, écran Joueur et équipements équipés.
+- Notifications facultatives à la fin des minuteurs.
+- Action Raccourcis « Importer un export ».
+- Bouton « Lancé » : une amélioration commencée est prise en compte avant le prochain export.
 - Direction artistique « Village vivant » (polices Lilita One et Fredoka, licence OFL).
 - Accessibilité : très grande police, VoiceOver, états limites.
 - Squelette du dépôt : paquet `VillagePlannerKit` avec les contrats de types, outil `outils`, app provisoire, intégration continue.

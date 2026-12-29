@@ -2,7 +2,7 @@ import Foundation
 import Testing
 @testable import VillagePlannerKit
 
-// Action « Importer un export » (T27) : le chemin d'import est celui de l'app ; aucun texte ne le fait planter.
+// Action « Importer un export » : le chemin d'import est celui de l'app ; aucun texte ne le fait planter.
 
 @Suite struct ImportTexteTests {
     /// Un import avec un compteur d'`actualiser` (widget, notifications) ; dossier jetable.

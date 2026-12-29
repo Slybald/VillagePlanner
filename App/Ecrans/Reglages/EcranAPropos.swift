@@ -1,7 +1,7 @@
 import VillagePlannerKit
 import SwiftUI
 
-/// « À propos » : version, date des données, mention non officielle de Supercell (PLAN §9) et crédits.
+/// « À propos » : version, date des données, mention non officielle de Supercell et crédits.
 struct EcranAPropos: View {
     @Environment(ModeleApp.self) private var modele
 

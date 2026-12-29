@@ -7,7 +7,7 @@ struct CarteCouloir: View {
     let couloir: Couloir
     let plan: PlanAffiche
     let reference: ReferenceData
-    /// Les marques « Lancé » appliquées au village (T28).
+    /// Les marques « Lancé » appliquées au village.
     var lancees: LocalActionsResult? = nil
     @Binding var ouvert: Bool
 

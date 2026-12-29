@@ -2,7 +2,7 @@ import Foundation
 import Testing
 @testable import VillagePlannerKit
 
-// Le profil en une phrase et les questions sur le plan (T21). Village : l'export réel anonymisé `reel-hdv16` (tag factice #2PP).
+// Le profil en une phrase et les questions sur le plan. Village : l'export réel anonymisé `reel-hdv16` (tag factice #2PP).
 // Aucun test n'appelle le vrai service : le transport est simulé. Les attaques jouent un modèle qui obéit à une question piégée :
 // l'écran ne doit alors montrer aucune valeur que l'app n'a pas calculée.
 

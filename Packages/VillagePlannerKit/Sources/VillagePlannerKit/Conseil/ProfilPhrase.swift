@@ -1,6 +1,6 @@
 import Foundation
 
-// Le profil de jeu en une phrase (PLAN §6.1, T21). Même principe que le conseiller (T20) : le modèle ne produit aucun texte
+// Le profil de jeu en une phrase. Même principe que le conseiller : le modèle ne produit aucun texte
 // libre. Il remplit un formulaire dont chaque champ est borné par le schéma (listes fermées, entiers énumérés, épingles =
 // identifiants présents dans le village) ; l'app revérifie tout (G2), compose elle-même le profil et ses différences en clair,
 // et ne l'applique qu'après confirmation de l'utilisateur.

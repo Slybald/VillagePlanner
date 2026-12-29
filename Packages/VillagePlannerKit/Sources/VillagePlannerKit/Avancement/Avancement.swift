@@ -1,4 +1,4 @@
-// L'avancement (règles A1 à A5, PLAN §5.1) : le chemin entre « HDV précédent terminé » et « HDV actuel terminé ».
+// L'avancement (règles A1 à A5) : le chemin entre « HDV précédent terminé » et « HDV actuel terminé ».
 
 /// L'avancement d'une catégorie : fait, à faire, unité.
 public struct Progress: Sendable, Equatable {

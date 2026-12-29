@@ -1,6 +1,6 @@
 import Foundation
 
-/// Une notification à planifier (T26) : quand, et ce qu'elle dit.
+/// Une notification à planifier : quand, et ce qu'elle dit.
 public struct Echeance: Sendable, Equatable {
     public let date: Date
     public let titre: String
@@ -13,7 +13,7 @@ public struct Echeance: Sendable, Equatable {
     }
 }
 
-/// Les notifications du plan (PLAN §7.4) : une par fin de minuteur de la photo, regroupées, reportées hors des
+/// Les notifications du plan : une par fin de minuteur de la photo, regroupées, reportées hors des
 /// heures sans jeu, au plus `plafond`. Fonction pure : la date courante est un paramètre.
 public enum Echeances {
     /// iOS garde 64 notifications en attente ; l'app n'en demande jamais plus de vingt.

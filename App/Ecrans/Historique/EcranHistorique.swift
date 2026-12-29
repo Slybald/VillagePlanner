@@ -27,7 +27,7 @@ struct HistoriqueAffiche: Sendable {
     }
 }
 
-/// L'écran Historique (PLAN §3.4) : la courbe de l'avancement total, puis les photos avec leur ticket.
+/// L'écran Historique : la courbe de l'avancement total, puis les photos avec leur ticket.
 struct EcranHistorique: View {
     let reference: ReferenceData
     @Environment(ModeleApp.self) private var modele

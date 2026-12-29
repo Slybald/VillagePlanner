@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// Le bouton système de collage : seul moyen de lire le presse-papiers sans alerte d'iOS (PLAN §7.5).
+/// Le bouton système de collage : seul moyen de lire le presse-papiers sans alerte d'iOS.
 /// L'accent est réservé à cette action.
 struct BoutonColler: View {
     @Environment(ModeleApp.self) private var modele
