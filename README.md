@@ -9,6 +9,9 @@ App iPhone gratuite et non officielle : elle suit l'avancement de ton village de
 - Elle calcule ton avancement à ton hôtel de ville, au total et par catégorie.
 - Elle propose l'ordre des améliorations pour chaque ouvrier, le labo et la maison des familiers.
 - Elle date chaque amélioration et dit combien d'or, d'élixir et d'élixir noir réunir, pour quand.
+- Un bouton « Lancé » note une amélioration commencée sans attendre le prochain export.
+- Des widgets (écran d'accueil et écran verrouillé) montrent les postes libres et les comptes à rebours ; des notifications facultatives préviennent à la fin des minuteurs.
+- L'action Raccourcis « Importer un export » enregistre un export sans ouvrir l'app : voir [docs/raccourci.md](docs/raccourci.md).
 - Un conseiller explique le plan en quelques phrases ; les chiffres viennent toujours du moteur de calcul.
 
 <p align="center">
